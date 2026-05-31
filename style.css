@@ -177,3 +177,38 @@ button{
     justify-content: center;
 
 }
+
+.cta {
+    background-color: #3882f6;
+    margin:50px;
+    padding:25px;
+    display: flex;
+    justify-content: space-evenly;
+    gap:20px;
+}
+.cta-1 {
+    color: #f9faf8;
+    font-size: 40px;
+    font-weight: 900;
+    text-align: justify;
+}
+
+.cta-2 {
+    color: #ffffffd5;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.button-cta {
+    border-color: #f9faf8;
+    background-color: #3882f6;
+    padding:20px;
+}
+
+.footer {
+    display: flex;
+    background-color: #1f2937;
+    padding: 15px;
+    justify-content: center;
+    color: #f9faf8;
+}
