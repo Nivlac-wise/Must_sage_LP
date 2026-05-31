@@ -93,7 +93,7 @@ button{
 }
 
 
-.h2 {
+.h2{
     color:#1f2937;
     font-size: 46px;
     font-weight: 900;
@@ -136,4 +136,44 @@ button{
     align-items: center;
     justify-content: center;
     font-size: 15px;
+    gap:30px;
+}
+
+.testimony {
+    background-color: #e6e7eb;
+    text-align: center;
+}
+
+.t-info {
+       display: flex;
+    flex-flow: column wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap:30px;
+
+    margin-bottom: auto;
+    padding:80px;
+}
+
+.t-img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+
+.h-t {
+    color:#1f2937;
+    font-size: 46px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    padding-top:50px;
+}
+
+.t-infos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
